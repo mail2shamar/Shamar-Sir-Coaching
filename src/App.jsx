@@ -110,7 +110,7 @@ const SUBJECT_PREFS = [
 const MENTOR_PHOTO = '100714.jpg';
 const UPI_QR_IMAGE = '102772.png';
 
-const todayISO = () => new Date().toISOString().split('T')[0];
+const formatINR = (n) => "₹" + Number(n || 0).toLocaleString("en-IN");
 const formatINR = (n) => `₹${Number(n || 0).toLocaleString('en-IN')}`;
 const digitsOnly = (s = '') => String(s).replace(/\D/g, '');
 const waNumber = (phone = '+91 6001984131') => {
