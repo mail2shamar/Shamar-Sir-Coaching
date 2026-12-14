@@ -78,18 +78,18 @@ const DEFAULT_SETTINGS = {
   headerAddress: 'Address : 02, Amtola, Nagaon (Assam) 782002',
   phone: '+91 6001984131',
   upiId: 'mail2shamar-2@okhdfcbank',
-  upiPayeeName: 'SHAMAR',
+  upiPayeeName: 'SHAMAR SIR COACHING',
   signatoryName: 'Shamar Ali',
-  signatoryDesignation: 'Founder & Director',
+  signatoryDesignation: 'Teacher & Mentor',
   adminId: 'Shamar sc',
   adminPassword: 'TanSham0009',
   classFees: {
-    'Class 7 Foundation': 600,
-    'Class 8 Foundation': 700,
-    'Class 9 Pre-Board': 800,
-    'Class 10 HSLC Board': 1000,
+    'Class 7 Foundation': 500,
+    'Class 8 Foundation': 500,
+    'Class 9 Pre-Board': 600,
+    'Class 10 HSLC Board': 700,
     'Class 11 HS': 1200,
-    'Class 12 HS Board': 1500
+    'Class 12 HS Board': 1200
   }
 };
 
@@ -103,11 +103,11 @@ const CLASS_LIST = [
 ];
 
 const SUBJECT_PREFS = [
-  'All 3 Subjects (Maths, Science & English)',
-  'Maths & Science',
+  ' Both Mathematics & Science',
+  'Maths & English Grammar',
   'Mathematics Only',
   'Science Only',
-  'English Only'
+  'English Grammar Only'
 ];
 
 const MENTOR_PHOTO = '/100714.jpg';
@@ -500,7 +500,7 @@ const generateFeeReceiptPdf = (student, receipt, settings, showToast) => {
   ctx.fillStyle = '#0F172A';
   ctx.font = 'bold 24px sans-serif';
   ctx.fillText(
-    'Authorized Signatory | ' + (settings.signatoryDesignation || 'Founder & Director'),
+    'Authorized Signatory | ' + (settings.signatoryDesignation || 'Teacher & Monitor'),
     1150,
     1562
   );
