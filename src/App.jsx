@@ -1288,15 +1288,7 @@ export default function App() {
           </div>
 
           <div className="flex items-center gap-2">
-            <span
-              className={
-                'inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold ' +
-                (cloudOnline ? 'bg-emerald-500/20 text-emerald-100 border border-emerald-300/40' : 'bg-white/15 text-pink-100')
-              }
-            >
-              <span className={'h-2 w-2 rounded-full ' + (cloudOnline ? 'bg-emerald-300' : 'bg-amber-300')} />
-              {cloudOnline ? 'Live Cloud' : 'Connecting'}
-            </span>
+            
             <button
               type="button"
               onClick={() => setDark((d) => !d)}
