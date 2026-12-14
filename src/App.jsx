@@ -1301,9 +1301,10 @@ export default function App() {
       </header>
 
       {/* Main Content Container */}
-      <main className="mx-auto max-w-4xl px-4 py-5 space-y-6">        
-        {activeStudent ? (
+      <main className="mx-auto max-w-4xl px-4 py-5 space-y-6">
+                {(activeStudent || isAdmin) ? (
           <>
+      
 
         {/* ======================== HOME TAB ======================== */}
         {tab === 'home' && (
@@ -2556,6 +2557,7 @@ export default function App() {
       </main>
 
       {/* Bottom Navigation Bar */}
+            {activeStudent && (
       <nav
         className={
           'fixed bottom-0 left-0 right-0 z-40 border-t backdrop-blur-md ' +
@@ -2583,6 +2585,7 @@ export default function App() {
           })}
         </div>
       </nav>
+      )}
     </div>
   );
 }
