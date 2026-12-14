@@ -115,7 +115,7 @@ const formatINR = (n) => "\u20B9" + Number(n || 0).toLocaleString("en-IN");
 const digitsOnly = (s = '') => String(s).replace(/\D/g, '');
 const waNumber = (phone = '+91 6001984131') => {
   const d = digitsOnly(phone);
-  return d.length === 10 ? `91${d}` : d;
+  return d.length === 10 ? "91" + d : d;
 };
 
 const formatTelPhone = (phone = '+91 6001984131') => {
