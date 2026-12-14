@@ -1301,7 +1301,10 @@ export default function App() {
       </header>
 
       {/* Main Content Container */}
-      <main className="mx-auto max-w-4xl px-4 py-5 space-y-6">
+      <main className="mx-auto max-w-4xl px-4 py-5 space-y-6">        
+        {activeStudent ? (
+          <>
+
         {/* ======================== HOME TAB ======================== */}
         {tab === 'home' && (
           <>
