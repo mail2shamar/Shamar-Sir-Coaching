@@ -1255,7 +1255,6 @@ export default function App() {
     { id: 'admission', label: 'Admission', icon: BookOpen },
     { id: 'portal', label: 'Portal', icon: Award },
     { id: 'fees', label: 'Pay Fees', icon: CreditCard },
-    { id: 'admin', label: 'Admin', icon: Shield }
   ];
 
   return (
