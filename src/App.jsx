@@ -2520,6 +2520,39 @@ export default function App() {
             )}
           </>
         )}
+                      </>
+        ) : (
+          <div className={`rounded-3xl p-6 shadow-sm border ${card}`}>
+            <div className="flex items-center gap-3 mb-4">
+              <div className="p-3 rounded-2xl bg-pink-500/10 text-pink-600">
+                <Lock className="w-6 h-6" />
+              </div>
+              <div>
+                <h2 className="text-lg font-black">Student Portal Login</h2>
+                <p className={`text-xs ${subText}`}>
+                  Login with your Student ID, Roll No, or Phone to access study notes, pending fees, and results.
+                </p>
+              </div>
+            </div>
+            <form onSubmit={handlePortalSearch} className="space-y-3">
+              <div className="relative">
+                <input
+                  type="text"
+                  placeholder="Enter Student ID (e.g. SSC-2026-001), Roll No, or Phone"
+                  value={portalQuery}
+                  onChange={(e) => setPortalQuery(e.target.value)}
+                  className={`w-full pl-4 pr-4 py-3.5 rounded-2xl border text-sm font-bold outline-none ${inputCls}`}
+                />
+              </div>
+              <button
+                type="submit"
+                className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-pink-600 to-rose-500 text-white font-black text-sm shadow-lg shadow-pink-500/25 flex items-center justify-center gap-2"
+              >
+                <Search className="w-4 h-4" /> Access Student Portal
+              </button>
+            </form>
+          </div>
+        )}
       </main>
 
       {/* Bottom Navigation Bar */}
